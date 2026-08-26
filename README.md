@@ -3,8 +3,7 @@
 ## 👤 Student Information
 
 - **Student Name:** Amarathunga Veedagamage Dilmi Kaushalya
-- **Student Number:** [YOUR_STUDENT_NUMBER]
-- **Slack Handle:** [YOUR_SLACK_HANDLE]
+- **Student Number:** 241722010
 - **GCP Project ID:** project-fb5ef45c-cd3d-4991-92d
 
 ------------------------------------------------------------------------
